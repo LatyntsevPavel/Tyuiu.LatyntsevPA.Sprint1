@@ -1,7 +1,7 @@
 ﻿using System;
 using Tyuiu.LatyntsevPA.Sprint1.Task0.V30.Lib;
 
-namespace Tyuiu.Latyntcev.Sprint1.Task0.V30
+namespace Tyuiu.Latyntsev.Sprint1.Task0.V30
 {
     class Program
     {
