@@ -5,10 +5,6 @@ namespace Tyuiu.Latyntsev.Sprint1.Task0.V30
 {
     class Program
     {
-        public Program()
-        {
-        }
-
         static void Main(string[] args)
         {
             DataService ds = new DataService();
