@@ -12,7 +12,7 @@ namespace Tyuiu.Latyntcev.Sprint1.Task0.V30
             Console.Title = "Спринт #1 | Выполнил: Latyntcev П. А. | ИСПБ-26-1";
             //Длина строки 75 символов
             Console.WriteLine("***************************************************************************");
-            Console.WriteLine("* Спринт  #1                                                              *");
+            Console.WriteLine("* Спринт #1                                                               *");
             Console.WriteLine("* Тема: Базовые навыки работы в C#                                        *");
             Console.WriteLine("* Задание #0                                                              *");
             Console.WriteLine("* Вариант #30                                                             *");
