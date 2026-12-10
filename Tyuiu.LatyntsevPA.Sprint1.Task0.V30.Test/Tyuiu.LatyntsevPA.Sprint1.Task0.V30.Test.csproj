@@ -12,7 +12,13 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Tyuiu.LatyntsevPA.Sprint1.Task0.V0.Lib\Tyuiu.LatyntsevPA.Sprint1.Task0.V30.Lib.csproj" />
+    <ProjectReference Include="..\Tyuiu.LatyntsevPA.Sprint1.Task0.V30.Lib\Tyuiu.LatyntsevPA.Sprint1.Task0.V30.Lib.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="tyuiu.cources.programming.interfaces">
+      <HintPath>..\..\DLL\tyuiu.cources.programming.interfaces.dll</HintPath>
+    </Reference>
   </ItemGroup>
 
   <ItemGroup>
